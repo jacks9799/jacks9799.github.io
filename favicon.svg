@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Joel A. Jackson monogram">
+  <rect width="512" height="512" rx="96" fill="#07090d"/>
+  <rect x="28" y="28" width="456" height="456" rx="74" fill="#12372a"/>
+  <rect x="28" y="424" width="114" height="60" rx="0" fill="#c8121c" clip-path="url(#b)"/>
+  <defs>
+    <clipPath id="b">
+      <rect x="28" y="28" width="456" height="456" rx="74"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#b)">
+    <rect x="28" y="446" width="114" height="38" fill="#c8121c"/>
+    <rect x="142" y="446" width="114" height="38" fill="#d99b26"/>
+    <rect x="256" y="446" width="114" height="38" fill="#1a5241"/>
+    <rect x="370" y="446" width="114" height="38" fill="#63d8ff"/>
+  </g>
+  <path d="M188 124h46v168c0 54-32 88-88 88-26 0-48-7-63-19l19-39c10 8 23 13 38 13 30 0 48-16 48-45V124zm148 0h46v168c0 54-32 88-88 88-26 0-48-7-63-19l19-39c10 8 23 13 38 13 30 0 48-16 48-45V124z" fill="#f6f1e8"/>
+  <circle cx="388" cy="144" r="22" fill="#63d8ff"/>
+</svg>
