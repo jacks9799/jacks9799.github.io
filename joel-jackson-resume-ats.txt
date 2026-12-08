@@ -1,6 +1,6 @@
 JOEL A. JACKSON
 Remote Senior Technical SEO Specialist | SEO Engineer | Organic Lead Attribution & Automation
-Honduras (Remote · U.S. Central Time, UTC-6) | Bilingual: English & Spanish
+Honduras · Remote · UTC-6 year-round (same as U.S. Central in winter, Mountain in summer) | Bilingual: English & Spanish
 Email: jajackson141@gmail.com
 LinkedIn: https://www.linkedin.com/in/joel-jackson-2b0891244
 GitHub: https://github.com/jacks9799
@@ -8,14 +8,14 @@ Portfolio: https://jacks9799.github.io/
 Google Credentials: https://skillshop.credential.net/profile/joeljackson411090/wallet
 
 SUMMARY
-Electronic Engineer and remote Technical SEO Specialist with 2.5+ years managing multi-client U.S. SEO portfolios (up to 26 active accounts at once), backed by commercial Data Analytics (SQL, Power BI) and hands-on Python and CI automation. Proven record recovering 'At Risk' accounts, resolving complex crawl and cannibalization problems, and tying rankings to trackable leads and sales, including a ground-up organic SEO build reaching $3.02M in quoted pipeline ($490.8K closed sales) and a 300+ URL cleanup growing organic quotable leads by +378%. Bilingual in English and Spanish (UTC-6 / U.S. Central Time).
+Electronic Engineer and remote Technical SEO Specialist with 2.5+ years managing multi-client U.S. SEO portfolios (up to 26 active accounts at once), backed by commercial Data Analytics (SQL, Power BI) and hands-on Python and CI automation. Proven record recovering 'At Risk' accounts, resolving complex crawl and cannibalization problems, and tying rankings to trackable leads and sales, including a ground-up organic SEO build reaching $3.02M in quoted pipeline ($490.8K closed sales) and a 300+ URL cleanup growing organic quotable leads by +378%. Bilingual in English and Spanish (UTC-6 year-round, same as U.S. Central in winter, Mountain in summer).
 
-VERIFIED WINS
+ANONYMIZED WINS
 - Ground-Up Organic Build (U.S. Plumbing Account): Grew 90-day clicks +220.6% (63 to 202), impressions +93.2% (31K to 59.9K), and avg position 25.3 to 16.2 (+36%). Cumulative results reached 1,933 total leads, 714 quotable leads, $3.02M quoted pipeline, and $490.8K closed sales (Dec 2025 to Sep 2026).
 - 300+ URL Cannibalization Cleanup (Multi-Location Franchise): Audited and consolidated 300+ overlapping URLs using Screaming Frog and GSC, moved the core franchise brand term back to Page 1 of Google, and grew organic quotable leads by +378% (9 to 43; total quotable +250%, 14 to 49) across Jan to Aug 2026.
 - Seasonal Demand Capture (Asphalt & Paving): Used low-season technical and service-page work to drive +156.2% Q1 clicks (80 to 205) and +1,500% Q1 quotable leads (1 to 16, $245.0K quotes, $41.1K closed sales), scaling to $1.05M cumulative sales and $1.93M quotes.
 - High-Value Account Recoveries: Tripled Q1 quotable organic leads (+300%, 14 to 56, 424 organic YTD) for a regional roofing client; tripled CTR (0.1% to 0.3%) and grew quote value +248% ($63.5K to $221.1K) after a complex redesign cleanup; moved 'At Risk' Framer, legacy Gutenberg WordPress, and multi-subdomain accounts back to 'On Track'.
-- Data & QA Automation: Cut internal reporting turnaround time by 20% using SQL, Excel, and Power BI; built a Python Technical SEO validator and GitHub Actions CI checks enforcing Google Search Essentials before deployment.
+- Data & QA Automation: Cut internal reporting turnaround time by 20% using SQL, Excel, and Power BI; built a private Python CLI quality gate integrated with CI to catch technical SEO and staging-to-production issues automatically before launch.
 
 PROFESSIONAL EXPERIENCE
 
@@ -40,9 +40,8 @@ Jr. Data Analyst | Pinturas DIPI (Honduras) | Jan 2023 to Feb 2024
 - Spotted repetitive manual reporting steps and simplified the workflow, cutting reporting turnaround time by 20%.
 
 INDEPENDENT TECHNICAL SEO & AUTOMATION PROJECTS | 2024 to Present
-- Automated Technical SEO Validator (Python CLI + GitHub Actions): Wrote a zero-dependency validator based on Google Search Central rules to check valid <head> HTML, unique titles/descriptions/H1s, canonicals, sitemap parity, JSON-LD syntax, image dimensions and alt text, favicons, 301 redirect chains, and staging vs. production noindex guardrails.
-- Structured AI QA Workflows: Built version-controlled AI workflows paired with Python/JSON checks and required human sign-off for technical audits, local SEO cycles, and reporting.
-- Lightweight Static Web Builds (Astro + Edge): Built fast static sites with layered CSS tokens, self-hosted fonts, AVIF/WebP image pipelines, strict CSP headers, and automated staging/production edge builds running at $0/month.
+- Built a private Python CLI quality gate integrated with CI to catch technical SEO and staging-to-production issues automatically before launch.
+- Built lightweight static websites in Astro with self-hosted fonts, strict security headers, and structured, reviewed AI-assisted QA with human sign-off before anything goes live.
 
 ADDITIONAL EXPERIENCE
 - Medical Interpreter (Bilingual EN/ES) | Propio Interpreting Services & LanguageLine Solutions | 2019 to 2022
@@ -64,5 +63,5 @@ CERTIFICATIONS
 CORE SKILLS
 - SEO & AI Search: Technical SEO, Local SEO, Multi-Location SEO, On-Page SEO, AI Search / GEO, SEO Audits, Crawlability & Indexation, URL Architecture, Keyword Cannibalization Cleanup, Google Business Profile (GBP), JSON-LD Structured Data, Core Web Vitals (LCP/INP/CLS), Site Migrations & 301 Redirects, Organic Lead Generation
 - Analytics & BI: Google Analytics 4 (GA4), Google Search Console (GSC), Google Tag Manager (GTM), Looker Studio, WhatConverts, Screaming Frog, Semrush, Power BI, SQL, Excel
-- Engineering, Automation & CMS: Python CLI Tooling, GitHub Actions CI/CD, AI Workflow Automation, Astro Static, HTML5, CSS, JavaScript, Cloudflare Workers, GitHub Pages, WordPress (Gutenberg & Elementor), Framer, Duda, Wix, Squarespace
+- Engineering, Automation & CMS: Python CLI Tooling, GitHub Actions CI/CD, AI-Assisted QA, Astro Static, HTML5, CSS, JavaScript, Cloudflare Workers, GitHub Pages, WordPress (Gutenberg & Elementor), Framer, Duda, Wix, Squarespace
 - Languages: English (Fluent / Professional) and Spanish (Native)
